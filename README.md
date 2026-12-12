@@ -1,6 +1,6 @@
 # Transaction Fraud Analysis Command Center
 
-<img width="1163" height="652" alt="Screenshot 2026-11-10 002447" src="https://github.com/user-attachments/assets/68bfb7b8-4a5a-4918-820a-42f14b758598" />
+<img width="1167" height="652" alt="main_dashboard" src="https://github.com/user-attachments/assets/fddb8f3b-f7e0-499a-a3ad-3c93f97727b0" />
 
 
 ## Executive Summary
@@ -24,7 +24,9 @@ Developed custom DAX measures to dynamically calculate risk across any filtered 
 ## Advanced UI/UX & Analytical Features
 * **Custom Report Page Tooltips:** Replaced default text tooltips with dynamic, embedded mini-dashboards. Hovering over a state on the primary geographic map instantly triggers a Top N filtered bar chart exposing the 10 highest-risk cities within that specific state.
 
-<img width="1162" height="656" alt="Screenshot 2026-11-10 002827" src="https://github.com/user-attachments/assets/78b6826f-55d7-48e0-8a68-69636ea192d8" />
+
+<img width="1165" height="652" alt="Screenshot 2026-12-12 234720" src="https://github.com/user-attachments/assets/48d41c92-dfce-4feb-8c9b-e38f21dce9f4" />
+
 
 
 * **Enterprise Interface:** Designed a high-contrast, dark-mode visual interface with strict grid alignment to minimize cognitive load for analysts.
