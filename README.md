@@ -20,6 +20,12 @@ A major financial institution is experiencing an unacceptably high volume of cre
 Developed custom DAX measures to dynamically calculate risk across any filtered dimension:
 * **Total Frauds:** `Total Frauds = CALCULATE(SUM(fact_transactions[is_fraud]))`
 * **Fraud Rate:** `Fraud Rate = DIVIDE([Total Frauds], [Total Transactions], 0)`
+* **Financial Loss Ratio:** `Financial Loss Ratio = DIVIDE([Total Fraud Amount],SUM(fact_transactions[amt]),0)`
+* **Total Fraud Amount:** `Total Fraud Amount = 
+CALCULATE(
+    [Total Amount],
+    'fact_transactions'[is_fraud] = 1
+)`
 
 ## Advanced UI/UX & Analytical Features
 * **Custom Report Page Tooltips:** Replaced default text tooltips with dynamic, embedded mini-dashboards. Hovering over a state on the primary geographic map instantly triggers a Top N filtered bar chart exposing the 10 highest-risk cities within that specific state.
