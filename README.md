@@ -38,6 +38,13 @@ CALCULATE(
 * **Enterprise Interface:** Designed a high-contrast, dark-mode visual interface with strict grid alignment to minimize cognitive load for analysts.
 * **Cross-Filtering Engine:** Integrated synchronized slicers (Geography, Industry Category, and Date Range) to allow instantaneous, multi-variable drill-downs.
 
+
 ## Actionable Business Insights
-* **Targeted Anomaly Detection:** Identified a massive, highly localized fraud spike in February 2019 targeting Grocery POS systems in Texas. 
-* **Risk Multiplication:** While the baseline fraud rate for the entire dataset is 0.58%, isolating the Texas Grocery POS vector revealed a localized fraud rate of **4.69%**—an 800% increase in risk, providing fraud investigators with a precise target for immediate intervention.
+
+- **High-Ticket Fraud Exposure (Volume vs. Value):** Across **1.3M transactions** (**$91.22M** total volume), the portfolio **Fraud Rate** is **0.58%**, yet fraud losses totaled **$3.99M**—a **4.37% Financial Loss Ratio**. Because dollar losses (4.37%) are **~7.5x** higher than transaction frequency (0.58%), fraudsters are disproportionately targeting high-value purchases.
+- **Primary Risk Driver (`Shopping Net`):** Online retail (`Shopping Net`) represents the largest systemic vulnerability in the portfolio:
+  - **Elevated Frequency:** **1.74% Fraud Rate** (**1,602** cases)—exactly **3x** the 0.58% portfolio baseline.
+  - **Severe Dollar Bleed:** **$1.60M** lost on **$8.13M** in volume, driving a **19.68% Financial Loss Ratio** (**~4.5x** the portfolio average).
+  - **High Materiality:** Generates only **8.9%** of total transaction value, yet accounts for **40.1%** of all financial fraud losses.
+- **Small-Sample Outlier Handling:** Unfiltered state-level slicing flagged **Delaware (`DE`)** at a 100% fraud rate (9 cases, $4.63K) and **Rhode Island (`RI`)** at 2.73% (15 cases, $10.99K). Combined, these represent **<0.4%** of total losses ($15.62K of $3.99M). Rather than distorting policy around small-sample noise, both were isolated as low-volume anomalies (likely single-card compromises) while strategy stayed focused on high-materiality drivers.
+- **Targeted Risk Mitigation:** Adding blanket security friction to high-volume everyday terminals like `Grocery POS` risks alienating legitimate customers. Risk controls—specifically step-up authentication (3D Secure / OTP) and stricter velocity limits—should instead target high-value `Shopping Net` transactions.
